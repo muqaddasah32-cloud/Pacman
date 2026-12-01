@@ -1,4 +1,3 @@
-
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
@@ -6,7 +5,6 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class GamePanel extends JPanel {
-
     private final GameLogic game;
     private final Timer animationTimer;
 

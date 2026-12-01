@@ -1,8 +1,5 @@
-
 public class GameLogic {
-
     public static final int TILE_SIZE = 22;
-
     private final String[] maze = {
         "###############",
         "#.............#",
@@ -35,7 +32,6 @@ public class GameLogic {
     public GameLogic() {
         restart();
     }
-
     public void restart() {
         board = new char[maze.length][maze[0].length()];
         score = 0;
@@ -53,10 +49,8 @@ public class GameLogic {
                 }
             }
         }
-
         playerX = 1;
         playerY = 1;
-
         collectDot();
     }
 
@@ -75,10 +69,8 @@ public class GameLogic {
         if (board[nextY][nextX] == '#') {
             return false;
         }
-
         playerX = nextX;
         playerY = nextY;
-
         collectDot();
         return true;
     }

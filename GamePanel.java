@@ -526,7 +526,6 @@ public class GamePanel extends JPanel {
                     "Dots left: " + game.getDotsRemaining(),
                     18, y + 17
             );
-
             g2.setColor(pink);
             g2.drawString("Arrow keys: Move", 18, y + 35);
 
